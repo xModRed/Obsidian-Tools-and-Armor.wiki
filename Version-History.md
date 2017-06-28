@@ -1,23 +1,23 @@
 # Contents
-[Early Development] (https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#early-development)
+[Early Development](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#early-development)
 
-[World Changing Update] (https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#world-changing-update)
+[World Changing Update](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#world-changing-update)
 
-[Smelters Update] (https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#smelters-update)
+[Smelters Update](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#smelters-update)
 
-[Bug Fix] (https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#bug-fix)
+[Bug Fix](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#bug-fix)
 
-[Marksman Update] (https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#marksman-update)
+[Marksman Update](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#marksman-update)
 
-[Block Update] (https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#block-update)
+[Block Update](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#block-update)
 
-[Hiatus Update] (https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#hiatus-update)
+[Hiatus Update](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#hiatus-update)
 
-[Revision Update] (https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#revision-update)
+[Revision Update](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#revision-update)
 
-[Revision Update 2] (https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#revision-update-2)
+[Revision Update 2](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#revision-update-2)
 
-[Achiever's Update] (https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#achievers-update)
+[Achiever's Update](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#achievers-update)
 
 ## Early Development 
 _Version 1.0.0 [Feb 14, 2017]_
