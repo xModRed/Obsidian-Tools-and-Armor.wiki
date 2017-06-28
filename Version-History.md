@@ -62,7 +62,7 @@ _Version 1.7.2 [May 29, 2017]_
 * Achievements (Do not work)
 * Updated version notifier
 
-Achiever's Update 
+## Achiever's Update 
 _Version 1.7.3 [June 27, 2017]_
 
 * Achievements Work
