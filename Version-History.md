@@ -1,3 +1,15 @@
+# Contents
+[Early Development]
+[World Changing Update]
+[Smelters Update]
+[Bug Fix]
+[Marksman Update]
+[Block Update]
+[Hiatus Update]
+[Revision Update]
+[Revision Update 2]
+[Achiever's Update]
+
 ## Early Development 
 _Version 1.0.0 [Feb 14, 2017]_
 
