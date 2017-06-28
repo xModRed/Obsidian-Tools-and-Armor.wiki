@@ -1,1 +1,1 @@
-Home
+[Home](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki)
