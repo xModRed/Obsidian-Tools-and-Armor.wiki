@@ -91,7 +91,7 @@ _Version 1.7.3 [June 27, 2017]_
 * Achievements Work
 
 ## Bug Fix 2
-_Version 1.7.3 [July 7, 2017]
+_ Version 1.7.3 [July 7, 2017]
 
 * Bug fix
 * Fixed names show up as (item.obsidian.itemname)
