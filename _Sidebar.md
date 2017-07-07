@@ -4,12 +4,12 @@
 
 [**Version History**](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History)
 
-**Items**
+### **Items**
 
 
 [**Items**](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Items)
 
-**Armor**
+### **Armor**
 
 
 [**Armor**](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Armor)
