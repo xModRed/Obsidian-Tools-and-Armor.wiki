@@ -2,4 +2,12 @@
 Here you can find crafting recipes, information about core features of the mod, and more!
 
 ## **Check the sidebar to get started! -->**
+
+The wiki is currently not done so expect changes and some things having nothing
+
+[**Download Now**](https://minecraft.curseforge.com/projects/obsidian-armor-and-tools)
+
+Get notified now join the discord to discuss features, bugs, changes, and what you want added.
+
+[**Join Now**](https://discord.gg/hx3vkM9)
  
