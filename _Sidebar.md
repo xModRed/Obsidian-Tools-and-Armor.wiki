@@ -6,12 +6,15 @@
 
 **Items**
 
+
 [**Items**](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Items)
 
 **Armor**
 
+
 [**Armor**](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Armor)
 
 **Info**
+
 
 [**About**](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/About)
