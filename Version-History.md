@@ -19,9 +19,11 @@
 
 [Achiever's Update](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#achievers-update)
 
-[Bug fix 2](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#bug-fix-2)
+[Bug Fix 2](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#bug-fix-2)
 
-[Language Support](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#)
+[Bug Fix 3](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#bug-fix-3)
+
+[Language Support](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#language-support)
 
 ## Early Development 
 _Version 1.0.0 [Feb 14, 2017]_
@@ -93,7 +95,7 @@ _Version 1.7.3 [June 27, 2017]_
 * Achievements Work
 
 ## Bug Fix 2
-_ Version 1.7.3 [July 7, 2017]_
+_Version 1.7.3 [July 7, 2017]_
 
 * Bug fix
 * Fixed names show up as (item.obsidian.itemname)
