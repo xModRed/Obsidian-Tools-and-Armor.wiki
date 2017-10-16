@@ -7,12 +7,12 @@
 [**Armor**](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Crafting-Recipes#armor)  
 
 ___
-## Blocks
+### Blocks
 
 
 [Return to top](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Crafting-Recipes#top)
 
-## Items
+### Items
 
 ![](https://vignette2.wikia.nocookie.net/obsid/images/8/89/Sword.png/revision/latest/scale-to-width-down/180?cb=20170608002356)
 ![](https://vignette2.wikia.nocookie.net/obsid/images/b/b7/Pickaxe.png/revision/latest/scale-to-width-down/180?cb=20170608002948)
@@ -23,7 +23,7 @@ ___
 
 [Return to top](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Crafting-Recipes#top)
 
-## Armor
+### Armor
 
 
 [Return to top](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Crafting-Recipes#top)
