@@ -113,7 +113,7 @@ _Version 1.7.5 [August 17, 2017]_
 * Minor bug fix
 
 ## Language Support
-_Version 1.7.3 [July 7, 2017]_
+_Version 1.7.6 [October 15, 2017]_
 
 * Multi-language support
      * (2 languages supported currently)
