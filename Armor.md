@@ -4,12 +4,12 @@ The Obsidian Armor is stronger and last longer than the Diamond Armor. It can be
 
 ## Durability, Toughness, and Rating
 
-Durability:  1375 
-Toughness:  2 
-Helmet:  +5 armor 
-Chestplate:  + 5 armor 
-Leggings:  + 8 armor 
-Boots:  + 5 armor 
+* Durability:  1375 
+* Toughness:  2 
+* Helmet:  +5 armor 
+* Chestplate:  + 5 armor 
+* Leggings:  + 8 armor 
+* Boots:  + 5 armor 
 
 ## Active Effects
 
