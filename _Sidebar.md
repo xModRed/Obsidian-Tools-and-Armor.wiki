@@ -15,3 +15,4 @@
 ### **Info**
 
 [**About**](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/About)
+[**Language Support**](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Language-support)
