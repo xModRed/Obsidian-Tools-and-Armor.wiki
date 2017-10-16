@@ -99,21 +99,21 @@ _ Version 1.7.3 [July 7, 2017]_
 * Fixed names show up as (item.obsidian.itemname)
 
 ## Bug Fix 3
-_ Version 1.7.5 [August 2, 2017]_
+_Version 1.7.5 [August 2, 2017]_
 
 * Bug fix
 * Fixed bow recipe
 
 ## Hiatus Update 2
-_ Version 1.7.5 [August 17, 2017]_
+_Version 1.7.5 [August 17, 2017]_
 
 * Supports Minecraft version 1.12x
 * Minor bug fix
 
 ## Language Support
-_ Version 1.7.3 [July 7, 2017]_
+_Version 1.7.3 [July 7, 2017]_
 
 * Multi-language support
-     (2 languages supported currently)
-*Re-work of smelting obsidian ore 
-     output 3x nuggets instead of ingot for balance
+     * (2 languages supported currently)
+* Re-work of smelting obsidian ore 
+     * output 3x nuggets instead of ingot for balance
