@@ -25,6 +25,8 @@
 
 [Language Support](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#language-support)
 
+[Anniversary Update](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#anniversary-update)
+
 ## Early Development 
 _Version 1.0.0 [Feb 14, 2017]_
 
@@ -119,3 +121,9 @@ _Version 1.7.6 [October 15, 2017]_
      * (2 languages supported currently)
 * Re-work of smelting obsidian ore 
      * output 3x nuggets instead of ingot for balance
+
+## Anniversary Update
+_Version 1.8.2 [March 14, 2018]_
+
+* Improved code structure
+* Minor bug-fix
