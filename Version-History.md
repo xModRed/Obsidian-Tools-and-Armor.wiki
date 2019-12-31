@@ -81,7 +81,7 @@ Added
 * Obsidian Block
 
 Fixed 
-* Obsidian Bow Unable To Be Crafted
+* Obsidian Bow Unable to Be Crafted
 
 ## Shapeless Update
 _Version 1.6.2 [Feb 21, 2017]_
@@ -147,8 +147,8 @@ Added
 * Multi-Language Support
      * English
      * Spanish
-* Re-Work Of Smelting Obsidian Ore 
-     * Output Changed To Nuggets Instead Of Ingot For Balance
+* Re-Work of Smelting Obsidian Ore 
+     * Output Changed to Nuggets Instead of Ingot For Balance
 
 ## Anniversary Update
 _Version 1.8.2 [March 14, 2018]_
