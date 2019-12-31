@@ -133,9 +133,9 @@ _Version 2.0 [December 30, 2019]_
 
 * Entire Rework
 * Item Balances
-
-Config File
-Obsidian Nugget
-Obsidian Ore
-Ore Generation
-Update Checker
+Removed
+* Config File
+* Obsidian Nugget
+* Obsidian Ore
+* Ore Generation
+* Update Checker
