@@ -32,11 +32,12 @@
 ## Early Development 
 _Version 1.0.0 [Feb 14, 2017]_
 
+# Added
 * Obsidian tools
-* Crafting Recipes for the Sword, Pickaxe, Axe, and Shovel
+* Crafting Recipes For Tools
 * Obsidian Ingot
-* Obsidian block recipe
-* Creative tab and textures
+* Obsidian Block Recipe
+* Creative Tab
 
 ## World Changing Update 
 _Version 1.0.2 [Feb 17, 2017]_
