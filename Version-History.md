@@ -127,3 +127,15 @@ _Version 1.8.2 [March 14, 2018]_
 
 * Improved code structure
 * Minor bug-fix
+
+## A New Age
+_Version 2.0 [December 30, 2019]_
+
+* Entire Rework
+* Item Balances
+
+Config File
+Obsidian Nugget
+Obsidian Ore
+Ore Generation
+Update Checker
