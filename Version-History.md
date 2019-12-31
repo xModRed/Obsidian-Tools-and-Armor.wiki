@@ -42,27 +42,34 @@ Added
 ## World Changing Update 
 _Version 1.0.2 [Feb 17, 2017]_
 
-* Obsidian ore and generation
-* Added Armor Recipes
-* Obsidian nugget item
+Added
+* Obsidian Ore and Generation
+* Armor Recipes
+* Obsidian Nugget
 
 ## Smelters Update
 _Version 1.0.4 [Feb 17, 2017]_
 
-* Obsidian ore smelting recipe
-* Tool durability, efficiency, etc..
-* Obsidian block recipe 
+Added
+* Obsidian Ore Smelting Recipe
+* Tool Durability and Efficiency
+
+Changed
+* Obsidian Block Recipe 
 
 ## Bug Fix
 _Version 1.4.2 [Feb 18, 2017]_
 
-* Bug fixes
-* New version format structure
+* Bug Fixes
+* New Version Format Structure
 
 ## Marksman Update
 _Version 1.5.0 [Feb 19, 2017]_
 
-* Added Obsidian bow and recipe
+Added 
+* Obsidian Bow and Recipe
+
+Changed
 * Revamped creative tab
 
 ## Block Update
