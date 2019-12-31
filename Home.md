@@ -10,5 +10,5 @@ Here you can find crafting recipes, information about core features of the mod, 
 ### Join the discord chat channel
 Get notified now join the discord to discuss features, bugs, changes, and what you want added.
 
-[**Join Now**](https://discord.gg/hx3vkM9)
+[**Join Now**](https://discord.gg/WCerNMn)
  
