@@ -32,7 +32,7 @@
 ## Early Development 
 _Version 1.0.0 [Feb 14, 2017]_
 
-# Added
+Added
 * Obsidian tools
 * Crafting Recipes For Tools
 * Obsidian Ingot
