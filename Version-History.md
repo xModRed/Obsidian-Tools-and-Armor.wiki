@@ -32,17 +32,17 @@
 ## Early Development 
 _Version 1.0.0 [Feb 14, 2017]_
 
-* Obsidian tools.
-* Crafting Recipes for the Sword, Pickaxe, Axe, and Shovel.
-* Obsidian Ingot.
-* Obsidian block recipe.
-* Creative tab and textures.
+* Obsidian tools
+* Crafting Recipes for the Sword, Pickaxe, Axe, and Shovel
+* Obsidian Ingot
+* Obsidian block recipe
+* Creative tab and textures
 
 ## World Changing Update 
 _Version 1.0.2 [Feb 17, 2017]_
 
 * Obsidian ore and generation
-* Helmet, Chestplate, etc recipe
+* Added Armor Recipes
 * Obsidian nugget item
 
 ## Smelters Update
@@ -102,7 +102,7 @@ _Version 1.7.3 [June 27, 2017]_
 _Version 1.7.3 [July 7, 2017]_
 
 * Bug fix
-* Fixed names show up as (item.obsidian.itemname)
+* Fixed names show up as (item.obsidian.item.name)
 
 ## Bug Fix 3
 _Version 1.7.5 [August 2, 2017]_
@@ -133,11 +133,12 @@ _Version 1.8.2 [March 14, 2018]_
 ## A New Age
 _Version 2.0 [December 30, 2019]_
 
-* Entire Rework
-* Item Balances
+* Entire rework
+* Item balances
 
-* Config File Removed
-* Obsidian Nugget Removed
-* Obsidian Ore Removed
-* Ore Generation Removed
-* Update Checker Removed
+* Config file removed
+* Obsidian nugget removed
+* Obsidian ore removed
+* Ore generation removed
+* Update checker removed
+* Spanish language removed
