@@ -27,6 +27,8 @@
 
 [Anniversary Update](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#anniversary-update)
 
+[A New Age](https://github.com/xModRed/Obsidian-Tools-and-Armor/wiki/Version-History#a-new-age)
+
 ## Early Development 
 _Version 1.0.0 [Feb 14, 2017]_
 
