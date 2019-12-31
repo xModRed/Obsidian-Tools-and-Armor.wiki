@@ -1,7 +1,6 @@
 # **Available languages**
 
 * English (United States)
-* Spanish (España)
 
 ### **How to use**
 
