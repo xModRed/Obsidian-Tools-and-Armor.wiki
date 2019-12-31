@@ -60,7 +60,8 @@ Changed
 ## Bug Fix
 _Version 1.4.2 [Feb 18, 2017]_
 
-* Bug Fixes
+Fixed
+* Server Crashes and Client Issues
 * New Version Format Structure
 
 ## Marksman Update
@@ -70,83 +71,103 @@ Added
 * Obsidian Bow and Recipe
 
 Changed
-* Revamped creative tab
+* Redone Creative Tab
 
 ## Block Update
 _Version 1.6.0 [Feb 20, 2017]_
 
-* Added Obsidian Brick
-* Added Obsidian Block
-* Fixed Obsidian Bow not being able to be crafted 
+Added 
+* Obsidian Brick
+* Obsidian Block
 
-## Hiatus Update
+Fixed 
+* Obsidian Bow Unable To Be Crafted
+
+## Shapeless Update
 _Version 1.6.2 [Feb 21, 2017]_
 
-* Recipes no longer force shaped
-* Tool durability increased
-* Can now break down obsidian bricks and blocks into their respective items
+Changed
+* Recipes No Longer Force Shaped
+* Tool Durability Increased
+* Can Now Break Obsidian Bricks and Slabs Into Their Respective Items
 
 ## Revision Update
 _Version 1.7.0 [May 27, 2017]_
 
-* Obsidian brick, and brick slabs removed
-* Spawn rate increased (previous 10% chance, current 20% chance)
-* Revised textures of armor and tools
-* Configuration file added (Doesn't fully work values do not change the way the mod works for some reason)
-* Update notifications work better ingame
+Removed
+* Obsidian Brick
+* Obsidian Slab
+
+Changed
+* Ore Spawn Rate
+* Revised Textures
+
+Added
+* Configuration file
+* Update Notification
 
 ## Revision Update 2
 _Version 1.7.2 [May 29, 2017]_
 
-* Achievements (Do not work)
-* Updated version notifier
+Added
+* Achievements
+
+*Updated
+* Version Notification
 
 ## Achiever's Update 
 _Version 1.7.3 [June 27, 2017]_
 
-* Achievements Work
+Fixed
+* Achievements Now Work
 
 ## Bug Fix 2
 _Version 1.7.3 [July 7, 2017]_
 
-* Bug fix
-* Fixed names show up as (item.obsidian.item.name)
+Fixed
+* Fixed Names Showing Up As (item.obsidian.item.name)
 
 ## Bug Fix 3
 _Version 1.7.5 [August 2, 2017]_
 
-* Bug fix
-* Fixed bow recipe
+Fixed
+* Fixed Box Recipe
 
 ## Hiatus Update 2
 _Version 1.7.5 [August 17, 2017]_
 
-* Supports Minecraft version 1.12x
-* Minor bug fix
+Update
+* Supports Minecraft Version 1.12x
+* Minor Bug Fix
 
 ## Language Support
 _Version 1.7.6 [October 15, 2017]_
 
-* Multi-language support
-     * (2 languages supported currently)
-* Re-work of smelting obsidian ore 
-     * output 3x nuggets instead of ingot for balance
+Added
+* Multi-Language Support
+     * English
+     * Spanish
+* Re-Work Of Smelting Obsidian Ore 
+     * Output Changed To Nuggets Instead Of Ingot For Balance
 
 ## Anniversary Update
 _Version 1.8.2 [March 14, 2018]_
 
-* Improved code structure
-* Minor bug-fix
+Fixed
+* Code Structure
+* Minor Bug Fix
 
 ## A New Age
 _Version 2.0 [December 30, 2019]_
 
+Update
 * Entire rework
 * Item balances
 
-* Config file removed
-* Obsidian nugget removed
-* Obsidian ore removed
-* Ore generation removed
-* Update checker removed
-* Spanish language removed
+Removed
+* Configuration File
+* Obsidian Nugget
+* Obsidian Ore
+* Ore Generation
+* Update Checker
+* Spanish Language
